@@ -20,6 +20,31 @@ The script is fully interactive and prompts the user for:
 
 ---
 
+# Netconf Fix Script
+
+This script logs into a network device, disables and re-enables **NETCONF-YANG**, and saves the configuration.  
+It is useful for resetting NETCONF functionality on Cisco devices.
+
+---
+
+## Installation & Setup
+
+You can install this tool in two ways:
+
+### Option 1: Clone from GitHub (recommended)
+```bash
+# Clone the repository
+git clone https://github.com/ChrisWilson2019/NetConf-Fix-Script.git
+cd NetConf-Fix-Script
+
+# (Optional) Create a Python virtual environment
+python3 -m venv venv
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+
 ## Prerequisites
 
 The script requires **Python 3** and the **Netmiko** library to interact with network devices.
